@@ -1,0 +1,14 @@
+package {{.Package}}
+
+import (
+	"github.com/louiss0/cobra-cli-template/cmd"
+	{{.GinkgoImport}}
+)
+
+var _ = Describe("{{.Subject}}", func() {
+
+    It("Works", func() {
+
+    })
+
+})

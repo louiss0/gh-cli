@@ -1,0 +1,18 @@
+package {{.Package}}_test
+
+import (
+	"bytes"
+	"fmt"
+	"testing"
+
+	{{.GinkgoImport}}
+	"github.com/spf13/cobra"
+	tAssert "github.com/stretchr/testify/assert"
+)
+
+var assert *tAssert.Assertions
+
+func TestCobraCliTemplate(t *testing.T) {
+	assert = tAssert.New(GinkgoT())
+	RunSpecs(t, "CMD Suite")
+}
